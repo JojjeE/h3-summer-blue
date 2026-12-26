@@ -11,7 +11,10 @@
 						{
 							"Set": {
 								"type": "ZRuntimeResourceID",
-								"value": { "resource": "00AFAF45C3BFC296", "type": "normal" }
+								"value": {
+									"resource": "00AFAF45C3BFC296",
+									"type": "normal"
+								}
 							}
 						},
 						false
@@ -19,9 +22,24 @@
 				}
 			]
 		},
-		{ "PatchEntity": ["feedf55224946ca4", { "SetName": "male_reg_suit_jacket_01_open_anisotropic" }] },
-		{ "PatchEntity": ["feedf55224946ca4", { "SetFactory": "0030064A0D638CFB" }] },
-		{ "PatchEntity": ["feedf55224946ca4", { "SetBlueprint": "0008604BF832BE95" }] },
+		{
+			"PatchEntity": [
+				"feedf55224946ca4",
+				{ "SetName": "male_reg_suit_jacket_01_open_anisotropic" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"feedf55224946ca4",
+				{ "SetFactory": "0030064A0D638CFB" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"feedf55224946ca4",
+				{ "SetBlueprint": "0008604BF832BE95" }
+			]
+		},
 		{
 			"PatchEntity": [
 				"feedf55224946ca4",
@@ -31,7 +49,10 @@
 						{
 							"Set": {
 								"type": "ZRuntimeResourceID",
-								"value": { "resource": "00E1A2FBAD24C628", "type": "normal" }
+								"value": {
+									"resource": "00E1A2FBAD24C628",
+									"type": "normal"
+								}
 							}
 						},
 						false
@@ -48,7 +69,10 @@
 						{
 							"Set": {
 								"type": "ZRuntimeResourceID",
-								"value": { "resource": "00A1B645711777B9", "type": "normal" }
+								"value": {
+									"resource": "00A1B645711777B9",
+									"type": "normal"
+								}
 							}
 						},
 						false
