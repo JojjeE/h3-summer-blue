@@ -236,15 +236,15 @@
 			"id": "sb-jacket",
 			"type": "selection",
 			"name": "Jacket",
-			"defaultValue": "change-this-to-something-else-3ad73d0cf5c9e25d",
+			"defaultValue": "sb-jacket-buttoned",
 			"options": [
 				{
-					"id": "change-this-to-something-else-3ad73d0cf5c9e25d",
+					"id": "sb-jacket-buttoned",
 					"name": "Buttoned",
 					"description": "Buttoned jacket."
 				},
 				{
-					"id": "change-this-to-something-else-1bfae700d9cec14d",
+					"id": "sb-jacket-unbuttoned",
 					"name": "Unbuttoned",
 					"description": "Unbutton the jacket.",
 					"image": "unbuttoned_jacket.jpg",
